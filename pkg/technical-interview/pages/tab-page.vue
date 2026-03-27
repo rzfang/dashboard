@@ -4,6 +4,7 @@ import { defineComponent } from 'vue';
 import Tab from '@shell/components/Tabbed/Tab.vue';
 import Tabbed from '@shell/components/Tabbed/index.vue';
 import TabContent1 from './tab-content-1.vue';
+import TabContent2 from './tab-content-2.vue';
 
 export default defineComponent({
   name: 'TabPage',
@@ -14,6 +15,7 @@ export default defineComponent({
     Tab,
     Tabbed,
     TabContent1,
+    TabContent2,
   },
 
   data () {},
@@ -33,7 +35,7 @@ export default defineComponent({
         <TabContent1 />
       </Tab>
       <Tab name="Tab 2" key="2">
-        <span>good job</span>
+        <TabContent2 />
       </Tab>
     </Tabbed>
   </div>
