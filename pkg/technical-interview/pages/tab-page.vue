@@ -6,6 +6,7 @@ import Tabbed from '@shell/components/Tabbed/index.vue';
 import TabContent1 from '../components/tab-content-1.vue';
 import TabContent2 from '../components/tab-content-2.vue';
 import TabContent3 from '../components/tab-content-3.vue';
+import TabContent4 from '../components/tab-content-4.vue';
 
 export default defineComponent({
   name: 'TabPage',
@@ -18,6 +19,7 @@ export default defineComponent({
     TabContent1,
     TabContent2,
     TabContent3,
+    TabContent4,
   },
 
   data () {},
@@ -41,6 +43,9 @@ export default defineComponent({
       </Tab>
       <Tab name="Tab 3" key="3">
         <TabContent3 />
+      </Tab>
+      <Tab name="Tab 4" key="4">
+        <TabContent4 />
       </Tab>
     </Tabbed>
   </div>
