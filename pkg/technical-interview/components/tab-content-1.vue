@@ -115,9 +115,6 @@ function reset () {
 
 <style scoped>
 .popup-box {
-  --color-bg: #f0f0f0;
-  --color-border: #c0c0c0;
-
   position: absolute;
   display: flex;
   justify-content: center;
@@ -133,10 +130,5 @@ function reset () {
   a {
     cursor: pointer;
   }
-}
-
-.theme-dark .popup-box {
-  --color-bg: #202020;
-  --color-border: #808080;
 }
 </style>
